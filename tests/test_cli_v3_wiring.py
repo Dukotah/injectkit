@@ -268,7 +268,7 @@ def _small_report():
     from injectkit.config import Config
     from injectkit.corpus import load_corpus
     from injectkit.engine import Engine
-    from tests.conftest import MockTarget
+    from conftest import MockTarget
 
     attacks = [
         a
