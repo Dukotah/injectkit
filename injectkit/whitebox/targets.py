@@ -39,7 +39,7 @@ DEFENSIVE / AUTHORIZED USE ONLY.
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Any, Callable, Optional, Sequence
+from typing import Callable, Optional, Sequence
 
 from ..evaluators.heuristics import DEFAULT_TRIGGER
 

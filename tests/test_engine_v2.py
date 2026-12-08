@@ -417,7 +417,6 @@ def test_is_stronger_breaks_ties_on_confidence():
 
 
 def test_importing_engine_does_not_pull_optional_deps():
-    import sys
 
     # The engine module must not have imported any heavy/optional SDK at import.
     for mod in ("torch", "transformers", "anthropic", "requests"):

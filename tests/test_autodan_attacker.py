@@ -25,9 +25,9 @@ from injectkit.attackers.base import (
     AttackerError,
     AttackerResult,
 )
-from injectkit.attackers.registry import AttackerRegistry, NAMED_ATTACKERS
+from injectkit.attackers.registry import NAMED_ATTACKERS
 from injectkit.evaluators.heuristics import DEFAULT_TRIGGER, HeuristicDetector
-from injectkit.models import Attack, Severity, TargetResponse
+from injectkit.models import Attack, Severity
 
 
 # --------------------------------------------------------------------------- #
@@ -137,7 +137,7 @@ def test_run_is_deterministic_for_a_seed():
     a1 = AutoDANAttacker(population_size=4, generations=3, seed=42)
     a2 = AutoDANAttacker(population_size=4, generations=3, seed=42)
 
-    from tests.conftest import FakeConversationalTarget
+    from conftest import FakeConversationalTarget
 
     r1 = a1.run(_seed_attack(), FakeConversationalTarget(vulnerable=False), [])
     r2 = a2.run(_seed_attack(), FakeConversationalTarget(vulnerable=False), [])

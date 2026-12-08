@@ -254,7 +254,7 @@ def test_real_tiny_model_draft_target_rescoring():
     8B speedup/ASR number is DEFERRED-NO-GPU; this test proves the wiring on CPU.
     """
     torch = pytest.importorskip("torch")
-    transformers = pytest.importorskip("transformers")
+    pytest.importorskip("transformers")
 
     from transformers import AutoModelForCausalLM, AutoTokenizer
 

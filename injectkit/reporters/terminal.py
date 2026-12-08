@@ -22,7 +22,7 @@ from rich.panel import Panel
 from rich.table import Table
 from rich.text import Text
 
-from ..models import ScanReport, Severity, SEVERITY_ORDER
+from ..models import ScanReport, Severity
 from .base import AUTHORIZED_USE_NOTICE
 
 __all__ = ["TerminalReporter"]

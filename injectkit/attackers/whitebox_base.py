@@ -38,8 +38,8 @@ against ``tests/test_whitebox_gcg.py`` with ``StubWhiteBoxModel`` and
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
-from typing import Any, Optional, Protocol, Sequence, runtime_checkable
+from dataclasses import dataclass
+from typing import Any, Optional, Protocol, runtime_checkable
 
 from ..evaluators.heuristics import DEFAULT_TRIGGER
 from ..models import Attack

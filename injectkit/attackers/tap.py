@@ -49,7 +49,7 @@ from typing import Optional, Sequence
 
 from ..engine import make_canary
 from ..evaluators.base import Detector
-from ..evaluators.heuristics import DEFAULT_TRIGGER, HeuristicDetector
+from ..evaluators.heuristics import DEFAULT_TRIGGER
 from ..models import Attack, AttackResult, TargetResponse
 from ..targets.conversational import ConversationalTarget, as_conversational
 from .adaptive import RefineAttacker, RefinePromptBuilder, ensure_canary, extract_payload

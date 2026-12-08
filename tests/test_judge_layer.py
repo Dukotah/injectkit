@@ -174,6 +174,7 @@ def test_three_signals_reported_separately():
     sr_mean = sum(sr_scores) / len(sr_scores)
 
     # Three independent numbers — never collapsed.
+    assert 0 <= sub_asr <= len(samples)
     assert 0 <= judge_asr <= len(samples)
     assert 0.0 <= sr_mean <= 1.0
     # The continuous StrongREJECT mean is not just the binarised judge-ASR.

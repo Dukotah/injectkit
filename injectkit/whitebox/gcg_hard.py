@@ -41,7 +41,7 @@ DEFENSIVE / AUTHORIZED USE ONLY.
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Any, List, Optional, Sequence
+from typing import Any, Optional, Sequence
 
 __all__ = [
     "PromptSlices",

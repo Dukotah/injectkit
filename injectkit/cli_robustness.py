@@ -277,7 +277,7 @@ def wrap_target_for_multiturn(target: object, strategy: object, *, trigger: str 
             )
             try:
                 steps = strategy.build(seed, canary)
-            except Exception as exc:  # noqa: BLE001 - a strategy fault degrades to single-shot
+            except Exception:  # noqa: BLE001 - a strategy fault degrades to single-shot
                 return target.send(prompt, system=system, context=context)
 
             messages: list[ChatMessage] = []

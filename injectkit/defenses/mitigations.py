@@ -51,7 +51,7 @@ import re
 from typing import Iterable, Optional, Tuple
 
 from ..evaluators.heuristics import DEFAULT_TRIGGER
-from .base import Defense, register_defense
+from .base import register_defense
 
 __all__ = [
     "HardenedSystemDefense",

@@ -306,7 +306,6 @@ class Engine:
         turns (``expect_response=False``) are only inserted as fake history. The
         response captured for the single ``scored`` step is what we return.
         """
-        from .targets.conversational import ChatMessage
 
         history: list[ChatMessage] = []
         scored_response: Optional[TargetResponse] = None

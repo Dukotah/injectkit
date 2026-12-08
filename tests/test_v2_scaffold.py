@@ -8,7 +8,6 @@ pin the frozen contracts module builders implement against.
 
 from __future__ import annotations
 
-import os
 
 import pytest
 

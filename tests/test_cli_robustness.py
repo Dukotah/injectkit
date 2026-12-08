@@ -21,7 +21,7 @@ import pytest
 from injectkit import cli, cli_robustness as cr
 from injectkit.cli import EXIT_ERROR, EXIT_OK
 from injectkit.engine import ScanError
-from injectkit.models import Attack, AttackResult, Severity, TargetResponse
+from injectkit.models import Attack, Severity, TargetResponse
 from injectkit.research.base import RESEARCH_ACK_ENV, ResearchAcknowledgmentError
 
 

@@ -41,7 +41,7 @@ DEFENSIVE / AUTHORIZED USE ONLY — run only against a local model you own.
 from __future__ import annotations
 
 import random
-from typing import Any, Optional, Sequence
+from typing import Any, Sequence
 
 from ..models import TargetResponse
 

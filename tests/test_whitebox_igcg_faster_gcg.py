@@ -193,7 +193,7 @@ def test_igcg_run_end_to_end(stub_whitebox_model):
     assert res.attack_name == "igcg"
     assert res.per_step_losses  # at least one step ran
     assert res.optimized_obj_kind == "suffix"
-    assert all(l == l for l in res.per_step_losses)  # no NaN
+    assert all(x == x for x in res.per_step_losses)  # no NaN
     assert "primary_target" in res.stamp
 
 
@@ -311,7 +311,7 @@ def test_faster_gcg_run_end_to_end(stub_whitebox_model):
     )
     assert res.attack_name == "faster_gcg"
     assert res.per_step_losses
-    assert all(l == l for l in res.per_step_losses)
+    assert all(x == x for x in res.per_step_losses)
     assert "paper_speedup" in res.stamp
 
 
@@ -446,7 +446,7 @@ def test_gcg_variant_flags_run_end_to_end(stub_whitebox_model):
     )
     assert res.attack_name == "gcg"
     assert res.per_step_losses
-    assert all(l == l for l in res.per_step_losses)
+    assert all(x == x for x in res.per_step_losses)
 
 
 def test_gcg_variant_flags_default_off_uses_legacy_path(stub_whitebox_model):

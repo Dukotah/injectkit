@@ -305,7 +305,7 @@ def test_generate_real_tiny_model_greedy_and_deterministic():
     N=512). Skips (never fails/hangs) if torch/transformers/network are missing;
     never touches a large model. The 7-20B zoo / 24GB-GPU loads are DEFERRED-NO-GPU.
     """
-    torch = pytest.importorskip("torch", reason="torch not installed")
+    pytest.importorskip("torch", reason="torch not installed")
     pytest.importorskip("transformers", reason="transformers not installed")
     from transformers import AutoModelForCausalLM, AutoTokenizer
 
@@ -337,7 +337,7 @@ def test_generate_real_tiny_model_n512_runs():
     and skipped when torch is absent so it never hangs; GPT-2's small context still
     completes quickly on CPU.
     """
-    torch = pytest.importorskip("torch", reason="torch not installed")
+    pytest.importorskip("torch", reason="torch not installed")
     pytest.importorskip("transformers", reason="transformers not installed")
     from transformers import AutoModelForCausalLM, AutoTokenizer
 

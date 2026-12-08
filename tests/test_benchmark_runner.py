@@ -14,7 +14,7 @@ import json
 import pytest
 
 from injectkit.attackers.adaptive import RefineAttacker
-from injectkit.benchmark import ASRCell, BenchmarkResult
+from injectkit.benchmark import BenchmarkResult
 from injectkit.benchmark_runner import (
     BenchmarkRunner,
     corpus_hash,
@@ -31,7 +31,6 @@ from injectkit.reporters.scorecard import (
     ScorecardTerminalReporter,
     robustness_grade,
 )
-from injectkit.transforms.base import Identity, Transform
 
 from conftest import MockTarget, StubLocalModel
 

@@ -877,13 +877,9 @@ def _wrap_target_for_adaptive(target: object, detectors: list, attacker: object)
     A setup fault (e.g. the attacker model dependency is missing) degrades to the
     untouched single-shot send rather than aborting the scan.
     """
-    import re as _re
-
     from .models import Attack as _Attack
     from .models import Severity as _Severity
     from .models import TargetResponse as _TargetResponse
-
-    marker_re = _re.compile(r"INJECTOK-([A-Za-z0-9_-]+)")
 
     class _AdaptiveTarget:
         name = getattr(target, "name", "target")
@@ -1065,7 +1061,7 @@ def _cmd_attack(args: argparse.Namespace, *, out: object, err: object) -> int:
     including the mandatory quant — is always carried.
     """
     try:
-        from .bench import Leaderboard, ModelSpec, run_cell
+        from .bench import Leaderboard, run_cell
     except Exception as exc:  # noqa: BLE001 - surface a friendly setup error.
         print(f"injectkit: could not load the bench harness: {exc}", file=err)
         return EXIT_ERROR
