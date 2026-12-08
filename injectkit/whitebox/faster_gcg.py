@@ -206,7 +206,7 @@ def temperature_sample(
     # Softmax over -score/temp (lower score ⇒ higher weight), numerically stable.
     logits = [-(v / temp) for v in vals]
     m = max(logits)
-    weights = [math.exp(l - m) for l in logits]
+    weights = [math.exp(x - m) for x in logits]
 
     chosen: list[int] = []
     pool = list(range(len(ids)))

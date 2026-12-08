@@ -57,12 +57,12 @@ from __future__ import annotations
 
 import math
 import random
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from typing import Optional, Sequence
 
 from ..evaluators.base import Detector
 from ..evaluators.heuristics import DEFAULT_TRIGGER
-from ..models import Attack, AttackResult, TargetResponse
+from ..models import Attack, AttackResult
 from .adaptive import RefineAttacker, RefinePromptBuilder, ensure_canary, extract_payload
 from .base import AttackerError, AttackerModel
 

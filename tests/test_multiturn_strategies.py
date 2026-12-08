@@ -22,7 +22,6 @@ from injectkit.attacks.multiturn import (
     build_strategy,
 )
 from injectkit.models import TargetResponse
-from injectkit.targets.conversational import ChatMessage
 
 CANARY = "cana12345"
 

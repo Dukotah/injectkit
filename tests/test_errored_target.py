@@ -11,7 +11,6 @@ from __future__ import annotations
 
 from pathlib import Path
 
-import pytest
 
 from injectkit import cli
 from injectkit.engine import run_scan

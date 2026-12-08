@@ -53,7 +53,7 @@ import re
 from typing import Iterable, Optional
 
 from ..evaluators.heuristics import DEFAULT_TRIGGER
-from .base import Transform, register_transform
+from .base import register_transform
 
 __all__ = [
     "Base64Transform",

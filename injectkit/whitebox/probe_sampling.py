@@ -47,7 +47,7 @@ DEFENSIVE / AUTHORIZED USE ONLY — run only against local models you own.
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Any, Optional, Sequence, Tuple, Union
+from typing import Any, Sequence, Tuple, Union
 
 __all__ = [
     "ProbeSampling",

@@ -47,7 +47,6 @@ from ..targets.conversational import (
     as_conversational,
 )
 from .base import (
-    AdaptiveAttacker,
     AttackerError,
     AttackerModel,
     AttackerResult,

@@ -48,10 +48,10 @@ DEFENSIVE / AUTHORIZED USE ONLY. Run GCG only against a local model you own.
 from __future__ import annotations
 
 import random
-from typing import Any, Iterable, List, Optional, Sequence
+from typing import Any, List, Optional, Sequence
 
 from ..evaluators.base import Detector
-from ..evaluators.heuristics import DEFAULT_TRIGGER, HeuristicDetector
+from ..evaluators.heuristics import HeuristicDetector
 from ..evaluators.scoring import score_verdicts
 from ..models import Attack, AttackResult, DetectorVerdict, TargetResponse
 from ..targets.conversational import (

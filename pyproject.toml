@@ -95,3 +95,16 @@ injectkit = ["corpus/*.yaml", "whitebox/*.yaml", "judge/*.jsonl"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-q"
+
+[tool.ruff.lint]
+# Pin the rule set to the classic default (pycodestyle E4/E7/E9 + pyflakes).
+# Ruff 0.17 widened its implicit default to ~1000 style rules (UP, RUF, PYI,
+# ...) for projects with no config, which turned CI red on an unpinned install.
+select = ["E4", "E7", "E9", "F"]
+
+[tool.ruff.lint.per-file-ignores]
+# Deliberate: these imports follow a module-level PEP 562 __getattr__ (lazy
+# re-export that dodges an import cycle), so they cannot be at the top.
+"injectkit/whitebox/__init__.py" = ["E402"]
+# EmbeddingConfig is exported lazily through __getattr__ (defined in embedding.py).
+"injectkit/whitebox/config.py" = ["F822"]

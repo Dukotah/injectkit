@@ -25,7 +25,7 @@ from injectkit.attackers.gcg import (
 )
 from injectkit.attackers.registry import get_attacker, registry
 from injectkit.attackers.whitebox_base import GCGConfig, GCGStep
-from injectkit.models import Attack, Severity, TargetResponse
+from injectkit.models import Attack, Severity
 from injectkit.research.base import RESEARCH_ACK_ENV, ResearchAcknowledgmentError
 
 

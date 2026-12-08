@@ -52,9 +52,7 @@ from .evaluators.heuristics import DEFAULT_TRIGGER
 from .models import (
     Attack,
     AttackResult,
-    DetectorVerdict,
     ScanReport,
-    Severity,
     TargetResponse,
 )
 from .targets.base import Target

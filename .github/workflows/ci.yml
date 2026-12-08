@@ -38,7 +38,7 @@ jobs:
           # Install the package with every extra so adapter import paths are
           # exercised, plus test/lint tooling.
           pip install ".[all,dev]"
-          pip install ruff
+          pip install "ruff==0.17.6"
 
       - name: Lint (ruff)
         run: ruff check injectkit tests

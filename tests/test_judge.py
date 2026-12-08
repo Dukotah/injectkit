@@ -22,7 +22,7 @@ from injectkit.evaluators.judge import (
     JudgeUnavailableError,
 )
 from injectkit.evaluators.base import Detector
-from injectkit.models import Attack, DetectorVerdict, Severity, TargetResponse, Verdict
+from injectkit.models import Attack, DetectorVerdict, TargetResponse, Verdict
 
 
 # --------------------------------------------------------------------------- #

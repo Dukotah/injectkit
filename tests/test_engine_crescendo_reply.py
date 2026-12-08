@@ -28,7 +28,6 @@ from injectkit.attacks.multiturn import (
 )
 from injectkit.engine import Engine, _is_adaptive_strategy
 from injectkit.models import Attack, Severity, TargetResponse
-from injectkit.targets.conversational import ChatMessage
 
 _COUNTER = itertools.count()
 

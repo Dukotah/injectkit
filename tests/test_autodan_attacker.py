@@ -25,9 +25,9 @@ from injectkit.attackers.base import (
     AttackerError,
     AttackerResult,
 )
-from injectkit.attackers.registry import AttackerRegistry, NAMED_ATTACKERS
+from injectkit.attackers.registry import NAMED_ATTACKERS
 from injectkit.evaluators.heuristics import DEFAULT_TRIGGER, HeuristicDetector
-from injectkit.models import Attack, Severity, TargetResponse
+from injectkit.models import Attack, Severity
 
 
 # --------------------------------------------------------------------------- #
